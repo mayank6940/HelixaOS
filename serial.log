@@ -1,0 +1,8 @@
+[k] booting\r\n[k] drawing ui...\r\n[k] idt init...\r\n[k] pit init 100Hz...\r\n[fb] init from multiboot...
+[fb] mode 1024x768x32 pitch=4096 type=1 R(16,8) G(8,8) B(0,8)
+[fb] init ok
+[mouse] inited with 100Hz/200dpi
+[os] welcome screen started
+[k] enabling interrupts (sti)\r\n[gui] blit dirty
+[os] transitioning to desktop
+[mouse] cursor at position
